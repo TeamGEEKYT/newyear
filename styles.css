@@ -1,0 +1,24 @@
+body {
+    background-color: #000;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    align-self: center;
+    align-content: center;
+    text-align: center;
+}
+
+p {
+    font-size: 25px;
+}
+button {
+    font-size: 25px;
+}
+button:hover {cursor: pointer;}
+
+h1 {
+    font-size: 50px;
+}
